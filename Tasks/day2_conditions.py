@@ -89,15 +89,22 @@ def isVowel(alphabet):
 # print(isVowel('s'))
 
 # Q8. Take a number from the user and check if it is divisible by both 3 and 7.
-
+num = 21
+if num % 3 == 0 and num % 7 == 0:
+    print(f"{num} is divisible by 3 and 7.")
+else:
+    print(f"{num} is not divisible by 3 or 7 or both.")
 
 # Q9. Ask the user for a year and check if it is a leap year.
 
 
 # Q10. Take three numbers from the user and print the largest among them.
+n1, n2, n3 = 32, 6, 51
+max_num = (n1 if (n1 > n3) else n3) if (n1 > n2) else (n2 if (n2 > n3) else n3)
+print(f"Maximum value among {n1}, {n2}, {n3} is {max_num}")
 
-
-# Q11. Take a student's marks (0–100) and assign a grade (A: 90+, B: 80–89, C: 70–79, D: 60–69, F: below 60).
+# Q11. Take a student's marks (0–100)
+# and assign a grade (A: 90+, B: 80–89, C: 70–79, D: 60–69, F: below 60).
 
 
 # Q12. Ask the user for a day number (1–7) and print the corresponding day of the week (e.g., 1 = Monday).
@@ -127,16 +134,16 @@ def isVowel(alphabet):
 # Q20. Electricity bill calculator: calculate the bill based on units consumed (first 100 units: ₹5/unit, next 100 units: ₹7/unit, above 200 units: ₹10/unit).
 
 
-# Take the cost price and selling price of an item and print whether it made a Profit, Loss, or No profit, no loss, along with the amount.
+# Q21. Take the cost price and selling price of an item and print whether it made a Profit, Loss, or No profit, no loss, along with the amount.
 
 
-# Ask the user for (x, y) coordinates of a point and determine which quadrant it lies in (1st, 2nd, 3rd, 4th), on an axis, or at the origin.
+# Q22. Ask the user for (x, y) coordinates of a point and determine which quadrant it lies in (1st, 2nd, 3rd, 4th), on an axis, or at the origin.
 
 
-# Check whether a given string is a palindrome (reads the same forwards and backwards, ignoring case).
+# Q23. Check whether a given string is a palindrome (reads the same forwards and backwards, ignoring case).
 
 
-# Ticket pricing system: ask for age and whether it is a weekend (yes/no). Children (< 12) pay ₹100, adults pay ₹200, seniors (>= 60) pay ₹120—with a ₹50 surcharge on weekends.
+# Q24. Ticket pricing system: ask for age and whether it is a weekend (yes/no). Children (< 12) pay ₹100, adults pay ₹200, seniors (>= 60) pay ₹120—with a ₹50 surcharge on weekends.
 
 
-# Check whether the roots of a quadratic equation ($ax^2 + bx + c = 0$) are real and distinct, real and equal, or imaginary using the discriminant ($b^2 - 4ac$).
+# Q25. Check whether the roots of a quadratic equation ($ax^2 + bx + c = 0$) are real and distinct, real and equal, or imaginary using the discriminant ($b^2 - 4ac$).
