@@ -2,35 +2,52 @@
 
 # Basics (1–10)
 
-# Create User Profile: Create a dictionary storing a user's name, age, and city, then print the city.
+# Create User Profile:
+# Create a dictionary storing a user's name, age, and city,
+# then print the city.
 # Test Data: {"name": "Aarav", "age": 24, "city": "Delhi"}
 # Expected Output: Delhi
-
+user_profile = {"name": "Aarav", "age": 24, "city": "Delhi"}
+print(user_profile["city"])
 
 # Safe Lookup with get(): Fetch a product's discount rate; if missing, return 0 instead of crashing.
 # Test Data: discounts = {"Laptop": 10, "Mouse": 5}, item = "Keyboard"
 # Expected Output: 0
-
-
+discounts = {"Laptop": 10, "Mouse": 5}
+item = "Keyboard"
+print(discounts.get(item, "No item exist so price is 0"))
 # Add New Inventory Item: Add "Mango": 60 to a fruit price dictionary.
 # Test Data: prices = {"Apple": 120, "Banana": 40}
 # Expected Output: {'Apple': 120, 'Banana': 40, 'Mango': 60}
-
+prices = {"Apple": 120, "Banana": 40}
+prices["Mango"] = 60
+print(prices)
 
 # Update Item Price: Update "Apple" price from 120 to 150.
 # Test Data: prices = {"Apple": 120, "Banana": 40}
 # Expected Output: {'Apple': 150, 'Banana': 40}
+prices = {"Apple": 120, "Banana": 40}
+prices["Apple"] = 150
+print(prices)
 
-
-# Remove Discontinued Item: Remove "Mouse" from the catalog using pop() and print the removed price.
+# Remove Discontinued Item:
+# Remove "Mouse" from the catalog using pop() and print the removed price.
 # Test Data: catalog = {"Laptop": 50000, "Mouse": 500}
 # Expected Output: 500 (remaining: {'Laptop': 50000})
-
+catalog = {"Laptop": 50000, "Mouse": 500}
+removed_item_info = catalog.pop("Mouse")
+print(removed_item_info)
 
 # Check Key Exists: Check if "admin" exists in a user roles dictionary.
 # Test Data: roles = {"dev": 2, "qa": 1}, key = "admin"
 # Expected Output: False
-
+roles = {"dev": 2, "qa": 1}
+key = "admin"
+profile = roles.keys()
+if key in profile:
+    print(True)
+else:
+    print(False)
 
 # List All Keys & Values: Print all subject names (keys) and marks (values) separately from a marksheet dictionary.
 # Test Data: marks = {"Math": 88, "Science": 92}
